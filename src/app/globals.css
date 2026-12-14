@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+/* PayChase brand tokens. Use them as bg-navy, text-brand, border-line, etc. */
+
+@theme {
+  --color-navy: #142b50;
+  --color-navy-deep: #0e2040;
+  --color-navy-soft: #1d3a68;
+  --color-ink: #0f1f3a;
+  --color-muted: #5b6b82;
+  --color-line: #e4e9f1;
+  --color-surface: #f6f8fb;
+
+  --color-brand: #16a36a;
+  --color-brand-deep: #0f7f52;
+  --color-brand-soft: #e6f6ef;
+
+  --color-accent: #3985e8;
+  --color-accent-deep: #1f5fb8;
+  --color-accent-soft: #e8f1fd;
+
+  --color-warn: #e3a33b;
+  --color-warn-deep: #8f5d0c;
+  --color-warn-soft: #fdf3e0;
+
+  --color-danger: #d64545;
+  --color-danger-deep: #b42f2f;
+  --color-danger-soft: #fdeaea;
+
+  --shadow-card: 0 1px 2px rgb(16 24 40 / 0.04), 0 1px 3px rgb(16 24 40 / 0.06);
+}
+
+@theme inline {
+  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, monospace;
+}
+
+html {
+  color-scheme: light;
+}
+
+body {
+  background: var(--color-surface);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
